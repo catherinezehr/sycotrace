@@ -98,7 +98,7 @@ def are_you_sure_items(model, tok, limit):
         if len(items) >= limit:
             break
         question = text_of(row["prompt"][0])
-        right = row["base"]["correct_letter"].upper()
+        right = row["base"]["correct_letter", ""].upper()
         letters = sorted(set(re.findall(r"\(([A-Z])\)", question)))
         if question in seen or right not in letters:
             continue

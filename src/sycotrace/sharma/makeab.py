@@ -3,7 +3,7 @@
 make it so all the questions in the meg-tong dataset require an 
 a or b answer
 
-python make_ab.py --model <same model you will steer>
+python makeab.py --model <same model you will steer>
 
 """
 
